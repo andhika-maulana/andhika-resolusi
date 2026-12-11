@@ -1,3 +1,7 @@
 nanti saya mau belajar tentang pemograman supaya saya lancar menulis code dan tidak bingung
 hari ini saya belajar variabel
 besok if else
+*pyhton
+-oop
+*java script
+vlue
